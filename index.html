@@ -45,10 +45,11 @@
 
     <h3>1. Oyun kayıtları ve ayarlar</h3>
     <p>Gearuna'nın temel oyun işlevleri için hesap açmanız veya ad, telefon numarası ya da e-posta adresi girmeniz gerekmez. Bölümler, yıldızlar, sanal oyun parası, atölye ilerlemesi, görevler, başarımlar, günlük ödül tarihleri ve reklam ödül hakları gibi oyun içi kayıtlar ile ses ve titreşim tercihleri uygulamanın cihazdaki özel depolama alanında tutulur. Bu bilgiler geliştiriciye ait bir sunucuya gönderilmez. Android'in yedekleme ve cihaz aktarımı işlevleri, cihaz ve uygulama yedekleme ayarlarına bağlı olarak uygulama verilerinin bir kopyasını saklayabilir.</p>
-    <p>Oyun, temel bulmaca işlevleri için internet bağlantısı gerektirmez. Reklam, rıza yönetimi, mağaza ve e-posta bağlantıları gibi çevrimiçi işlevler bağlantı gerektirebilir.</p>
+    <p>Oyun, temel bulmaca işlevleri için internet bağlantısı gerektirmez. Reklam, rıza yönetimi, mağaza, uygulama içi satın alma (sunulduğunda) ve e-posta bağlantıları gibi çevrimiçi işlevler bağlantı gerektirebilir.</p>
 
     <h3>2. Reklamlar ve üçüncü taraf hizmetleri</h3>
     <p>Gearuna'nın reklam etkinleştirilmiş sürümleri Google AdMob (Google Mobile Ads SDK) ve Google User Messaging Platform (UMP) kullanır. Reklamlar, isteğe bağlı ödüllü videoları ve bölüm geçişlerinde gösterilebilen reklamları içerebilir. Reklamların kapalı olduğu sürümde bu reklam SDK'ları kullanılmaz.</p>
+    <p>Yeni reklam düzeninin etkinleştirildiği sürümlerde geçiş reklamı, ilk kez tamamlanan üç bulmacadan sonra bölüm geçişinde gösterilmeye uygun hale gelir. Aynı bulmacanın tekrar tamamlanması bu sayacı artırmaz. Reklamın gösterilmesi bağlantı, reklam bulunabilirliği, gizlilik tercihleri ve geçiş reklamı için oturum içi bekleme süresi gibi koşullara bağlıdır. İsteğe bağlı ödüllü reklamlar sanal oyun parası kazanmak için kullanılabilir; bu reklamları izlemek zorunlu değildir.</p>
     <p>Reklam ve rıza hizmetleri, yapılandırma ve geçerli gizlilik tercihlerine göre Google ve ilgili reklam sağlayıcıları tarafından aşağıdaki türde bilgilerin işlenmesine ve paylaşılmasına yol açabilir:</p>
     <ul>
       <li>IP adresi ve IP adresinden tahmin edilen yaklaşık konum;</li>
@@ -65,24 +66,37 @@
     </ul>
 
     <h3>3. Rıza ve gizlilik tercihleri</h3>
-    <p>Reklam etkinleştirilen sürümlerde, gerektiğinde reklam ve veri işleme tercihlerinizi belirleyebilmeniz için UMP rıza mesajları gösterilebilir. Gerekli olduğu durumlarda uygulamanın Ayarlar ekranındaki gizlilik seçeneklerinden tercihlerinizi değiştirebilir veya rızanızı geri çekebilirsiniz. Cihazınızın Android gizlilik ayarlarından reklam kimliğinizi yönetebilirsiniz. Bir reklamı izlemek veya kişiselleştirilmiş reklamlara rıza vermek temel oyunu oynamanın şartı değildir. Reklam kişiselleştirmesini reddetmek her durumda reklamların tamamen kaldırılacağı anlamına gelmez.</p>
+    <p>Reklam etkinleştirilen sürümlerde, gerektiğinde reklam ve veri işleme tercihlerinizi belirleyebilmeniz için UMP rıza mesajları gösterilebilir. Gerekli olduğu durumlarda uygulamanın Ayarlar ekranındaki gizlilik seçeneklerinden tercihlerinizi değiştirebilir veya rızanızı geri çekebilirsiniz. Cihazınızın Android gizlilik ayarlarından reklam kimliğinizi yönetebilirsiniz. İsteğe bağlı ödüllü reklam izlemek veya kişiselleştirilmiş reklamlara rıza vermek temel oyunu oynamanın şartı değildir. Reklam kişiselleştirmesini reddetmek her durumda reklamların tamamen kaldırılacağı anlamına gelmez.</p>
 
-    <h3>4. E-posta, mağaza bağlantıları ve destek</h3>
+    <h3>4. Tam sürüm ve uygulama içi satın alma</h3>
+    <p>Bu bölüm yalnızca uygulama içi satın alma özelliğinin sunulduğu sürümlere uygulanır. Özellik henüz etkinleştirilmemiş sürümlerde satın alma işlemi yapılmaz.</p>
+    <p>Tam Sürüm, abonelik olmayan tek seferlik bir Google Play satın alması olarak sunulacaktır. Etkin bir Tam Sürüm hakkı, zorunlu geçiş reklamlarını kaldırır; isteğe bağlı ödüllü reklamlar kullanılmaya devam edebilir. Ödüllü reklamlar seçildiğinde 2. ve 3. bölümlerde açıklanan reklam verisi işleme ve gizlilik tercihleri geçerlidir. Tam Sürüm satın almak, reklam kişiselleştirmesine rıza vermek anlamına gelmez.</p>
+    <p>Satın alma özelliğinin etkin olduğu sürümlerde ödeme Google Play'in satın alma ekranı üzerinden yürütülür. Gearuna, banka kartı veya kredi kartı numaranızı, kart güvenlik kodunuzu ya da Google hesabı parolanızı istemez veya doğrudan almaz. Google Play ve ilgili ödeme hizmetleri, işlem için gereken hesap, ödeme ve fatura bilgilerini kendi politikalarına göre işleyebilir.</p>
+    <p>Uygulama, satın alma hakkını doğrulamak, etkinleştirmek, geri yüklemek ve iptal veya iadeleri değerlendirmek için Google Play'den ürün kimliği, satın alma durumu, satın alma belirteci (token), onay bilgisi ve mevcut olduğunda işlem kimliği gibi işlem bilgilerini alabilir. Google Play'in geliştiriciye sunduğu sipariş ve iade bilgileri de satın alma desteği, mali kayıtlar, sahteciliğin önlenmesi ve yasal yükümlülükler için kullanılabilir. Ödeme bilgileri reklam kişiselleştirmesi amacıyla geliştirici tarafından kullanılmaz. Ayrı bir geliştirici doğrulama sunucusu kullanılmaya başlanırsa bu politika, sunucuya aktarılan veriler ve saklama koşulları belirtilerek güncellenir.</p>
+    <p>Geçerli satın alma hakkı, aynı Google Play hesabıyla yeniden yükleme veya cihaz değişimi sonrasında Google Play üzerinden geri yüklenebilir. Satın alma hakkının geri yüklenmesi, yerel oyun ilerlemesinin geri yükleneceği anlamına gelmez. İptal, iade veya hakkın geri alınması halinde Tam Sürüm erişimi sona erebilir. Sipariş ve iade talepleri Google Play üzerinden veya destek adresimiz aracılığıyla yönetilebilir; uygulanabilir tüketici hakları saklıdır.</p>
+    <ul>
+      <li><a href="https://payments.google.com/files/privacy.html">Google Payments Gizlilik Bildirimi</a></li>
+      <li><a href="https://support.google.com/googleplay/answer/2850369?hl=tr">Google Play sipariş geçmişi</a></li>
+      <li><a href="https://support.google.com/googleplay/answer/15574897?hl=tr">Google Play iade talepleri</a></li>
+    </ul>
+
+    <h3>5. E-posta, mağaza bağlantıları ve destek</h3>
     <p>Destek veya öneri düğmesi cihazınızdaki e-posta uygulamasında bir taslak açar. E-posta kendiliğinden gönderilmez. Bir mesajı göndermeyi seçerseniz e-posta adresiniz, ilettiğiniz bilgi ve taslaktaki uygulama sürümü bilgisi talebinize cevap vermek ve sorunları değerlendirmek için kullanılır. Hassas bilgilerinizi destek mesajlarına eklememenizi öneririz. Google Play değerlendirme bağlantısını açarsanız Google Play'in kendi gizlilik koşulları uygulanır.</p>
 
-    <h3>5. Saklama, silme ve güvenlik</h3>
+    <h3>6. Saklama, silme ve güvenlik</h3>
     <p>Yerel oyun kayıtları, siz silene kadar veya uygulamanın depolama alanı temizlenene kadar cihazda kalabilir. Android Ayarlar &gt; Uygulamalar &gt; Gearuna &gt; Depolama bölümünden uygulama verilerini temizleyebilirsiniz. Bu işlem oyun ilerlemesini ve tercihlerinizi sıfırlar. Android yedeklerini ve geri yüklenmiş kopyaları ayrıca cihaz veya Google hesabı yedekleme ayarlarından yönetmeniz gerekebilir.</p>
+    <p>Satın alma özelliği sunulduğunda, cihazda tutulan satın alma hakkına ilişkin yerel bilgiler de uygulama verilerinin temizlenmesiyle silinebilir. Bu işlem Google Play'deki satın alma kaydını silmez ve kendiliğinden bir iade oluşturmaz. Google Play'in tuttuğu işlem kayıtları Google'ın saklama kurallarına tabidir. Geliştiricinin eriştiği sipariş ve iade kayıtları yalnızca satın alma hakkının yönetimi, destek, itirazlar ve geçerli mali ve yasal yükümlülükler için gerekli olduğu süre boyunca işlenir.</p>
     <p>Destek yazışmaları, talebi değerlendirmek, yanıtlamak ve geçerli yasal yükümlülükleri yerine getirmek için gerekli olduğu sürece saklanır. Destek yoluyla geliştiriciye ilettiğiniz kişisel bilgilerin erişimi, düzeltilmesi veya silinmesi hakkında yukarıdaki e-posta adresinden talepte bulunabilirsiniz. Google ve diğer üçüncü tarafların işlediği bilgilerin saklanması ve silinmesi kendi politikalarına tabidir.</p>
     <p>Oyun verileri Android'in uygulamaya özel depolama mekanizmasında tutulur. Google reklam SDK'sının aktardığı veriler, Google'ın teknik açıklamalarına göre iletim sırasında şifrelenir. Cihazınızı, hesabınızı ve e-posta uygulamanızı korumak için uygun güvenlik ayarlarını kullanmanızı öneririz.</p>
 
-    <h3>6. Çocukların gizliliği</h3>
+    <h3>7. Çocukların gizliliği</h3>
     <p>Oyun içinde kullanıcı hesabı, yaş veya doğum tarihi girişi ya da çocuklardan doğrudan kişisel bilgi isteme işlevi yoktur. Reklam ve rıza yapılandırmasının uygulamanın gerçek hedef kitlesine, geçerli yaşa uygunluk kurallarına ve Google Play gereksinimlerine uygun olması gerekir. Bir ebeveyn veya yasal temsilci, bir çocuğun bize destek kanalıyla kişisel bilgi ilettiğini düşünüyorsa bu bilgilerin incelenmesi ve uygun şekilde silinmesi için bizimle iletişime geçebilir.</p>
 
-    <h3>7. Bu politika sayfası ve haklarınız</h3>
+    <h3>8. Bu politika sayfası ve haklarınız</h3>
     <p>Bu sayfa harici izleme betiği, reklam etiketi veya çerez tabanlı analiz kodu içermez. Sayfaya erişim sırasında barındırma hizmeti GitHub, kendi hizmetinin güvenliği ve işletilmesi için bağlantıyla ilgili teknik bilgileri işleyebilir. Bkz. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi</a>.</p>
     <p>Geçerli mevzuatın sağladığı ölçüde kişisel verilerinize erişme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme veya işlemeyi kısıtlama ve rızanızı geri çekme gibi haklarınız olabilir. Talepleriniz için iletişim adresimizi kullanabilirsiniz. Ayrıca ilgili veri koruma kurumuna başvurabilirsiniz.</p>
 
-    <h3>8. Güncellemeler ve iletişim</h3>
+    <h3>9. Güncellemeler ve iletişim</h3>
     <p>Oyun işlevleri veya veri işleme uygulamaları değiştiğinde bu politika güncellenebilir. Son güncelleme tarihi sayfanın üstünde gösterilir. Yeni bir veri işleme amacı gerekli olduğunda uygun bildirim ve rıza süreçleri uygulanır.</p>
     <p><strong>Geliştirici:</strong> Muzaffer Eroğlu<br><strong>Uygulama:</strong> Gearuna<br><strong>İletişim:</strong> <a href="mailto:merogluyazilim@gmail.com">merogluyazilim@gmail.com</a></p>
   </article>
@@ -93,10 +107,11 @@
 
     <h3>1. Game records and settings</h3>
     <p>Gearuna's core gameplay does not require you to create an account or enter your name, phone number or email address. In-game records such as levels, stars, virtual coins, workshop progress, missions, achievements, daily reward dates and advertising reward eligibility, as well as sound and vibration preferences, are kept in the application's private storage on your device. These records are not sent to a developer-operated server. Android backup and device transfer features may retain a copy of app data depending on device and app backup settings.</p>
-    <p>The core puzzles do not require an internet connection. Online features such as advertising, consent management, store links and email links may require connectivity.</p>
+    <p>The core puzzles do not require an internet connection. Online features such as advertising, consent management, store links, in-app purchases (where available) and email links may require connectivity.</p>
 
     <h3>2. Advertising and third-party services</h3>
     <p>Ad-enabled versions of Gearuna use Google AdMob (Google Mobile Ads SDK) and Google User Messaging Platform (UMP). Ads may include optional rewarded videos and ads displayed between levels. Versions built with advertising disabled do not use these advertising SDKs.</p>
+    <p>In versions with the new advertising schedule enabled, an interstitial ad becomes eligible at a level transition after three first-time puzzle completions. Completing the same puzzle again does not increase this counter. Whether an ad appears depends on conditions such as connectivity, ad availability, privacy choices and the in-session interstitial cooldown. Optional rewarded ads may be used to earn virtual in-game coins; watching them is not required.</p>
     <p>Depending on configuration and applicable privacy choices, advertising and consent services may result in Google and relevant advertising providers processing and sharing the following types of information:</p>
     <ul>
       <li>IP address and approximate location inferred from the IP address;</li>
@@ -113,24 +128,37 @@
     </ul>
 
     <h3>3. Consent and privacy preferences</h3>
-    <p>Ad-enabled versions may display UMP consent messages when required so you can choose your advertising and data processing preferences. When required, you can change your preferences or withdraw consent through the privacy options in the application's Settings screen. You can manage your advertising ID in Android privacy settings. Watching an ad or consenting to personalized advertising is not a condition of playing the core game. Declining personalized advertising does not necessarily remove all ads.</p>
+    <p>Ad-enabled versions may display UMP consent messages when required so you can choose your advertising and data processing preferences. When required, you can change your preferences or withdraw consent through the privacy options in the application's Settings screen. You can manage your advertising ID in Android privacy settings. Watching optional rewarded ads or consenting to personalized advertising is not a condition of playing the core game. Declining personalized advertising does not necessarily remove all ads.</p>
 
-    <h3>4. Email, store links and support</h3>
+    <h3>4. Full Version and in-app purchases</h3>
+    <p>This section applies only to versions offering in-app purchases. Versions where the feature has not been enabled do not process purchases.</p>
+    <p>The Full Version will be offered as a one-time Google Play purchase, not a subscription. An active Full Version entitlement removes mandatory interstitial ads; optional rewarded ads may remain available. When you choose to watch rewarded ads, the advertising data practices and privacy choices described in sections 2 and 3 apply. Purchasing the Full Version does not constitute consent to personalized advertising.</p>
+    <p>In versions with purchases enabled, payments are handled through the Google Play purchase screen. Gearuna does not ask for or directly receive your credit or debit card number, card security code or Google account password. Google Play and relevant payment services may process account, payment and billing information needed for the transaction under their own policies.</p>
+    <p>The application may receive transaction information from Google Play, including product ID, purchase status, purchase token, acknowledgement information and, where available, transaction ID, to verify, activate and restore entitlements and address cancellations or refunds. Order and refund information made available to the developer by Google Play may also be used for purchase support, accounting, fraud prevention and legal obligations. The developer does not use payment information for advertising personalization. If a separate developer-operated verification server is introduced, this policy will be updated to describe the data transmitted to that server and its retention arrangements.</p>
+    <p>A valid purchase entitlement may be restored through Google Play using the same Google Play account after reinstalling or changing devices. Restoring a purchase entitlement does not mean that local game progress will be restored. Full Version access may end if a purchase is cancelled, refunded or revoked. Orders and refund requests can be managed through Google Play or our support contact; applicable consumer rights remain unaffected.</p>
+    <ul>
+      <li><a href="https://payments.google.com/files/privacy.html">Google Payments Privacy Notice</a></li>
+      <li><a href="https://support.google.com/googleplay/answer/2850369?hl=en">Google Play order history</a></li>
+      <li><a href="https://support.google.com/googleplay/answer/15574897?hl=en">Google Play refund requests</a></li>
+    </ul>
+
+    <h3>5. Email, store links and support</h3>
     <p>The support or feedback button opens a draft in your device's email application. No email is sent automatically. If you choose to send a message, your email address, the information you provide and the app version included in the draft are used to respond to your inquiry and assess issues. Please avoid including sensitive information in support messages. Opening the Google Play review link is subject to Google Play's own privacy terms.</p>
 
-    <h3>5. Retention, deletion and security</h3>
+    <h3>6. Retention, deletion and security</h3>
     <p>Local game records may remain on your device until you delete them or clear the application's storage. You can clear app data through Android Settings &gt; Apps &gt; Gearuna &gt; Storage. This resets game progress and preferences. You may also need to manage Android backups and restored copies separately through your device or Google account backup settings.</p>
+    <p>Where the purchase feature is offered, local purchase entitlement information stored on the device may also be removed when app data is cleared. This does not remove the purchase record held by Google Play or automatically issue a refund. Transaction records held by Google Play are subject to Google's retention rules. Order and refund records accessible to the developer are processed only for as long as necessary to manage entitlements, support, disputes and applicable financial and legal obligations.</p>
     <p>Support correspondence is retained for as long as necessary to assess and respond to requests and meet applicable legal obligations. You may contact the email address above to request access, correction or deletion of personal information you have provided to the developer through support. Retention and deletion of information processed by Google and other third parties are governed by their own policies.</p>
     <p>Game data is kept in Android's app-private storage. According to Google's technical disclosure, information transmitted by its advertising SDK is encrypted in transit. We recommend using appropriate security settings to protect your device, account and email application.</p>
 
-    <h3>6. Children's privacy</h3>
+    <h3>7. Children's privacy</h3>
     <p>The game does not include account creation, age or date-of-birth entry, or a feature that directly asks children to provide personal information. Advertising and consent configuration must be consistent with the application's actual target audience, applicable age-appropriate requirements and Google Play requirements. A parent or legal guardian who believes a child has provided personal information to us through the support channel may contact us to request review and appropriate deletion of that information.</p>
 
-    <h3>7. This policy page and your rights</h3>
+    <h3>8. This policy page and your rights</h3>
     <p>This page contains no external tracking scripts, advertising tags or cookie-based analytics code. When you access the page, its hosting provider, GitHub, may process connection-related technical information for service operation and security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
     <p>To the extent provided by applicable law, you may have rights to access, correct or delete personal data, object to or restrict processing, and withdraw consent. You may contact us to exercise applicable rights or contact the relevant data protection authority.</p>
 
-    <h3>8. Updates and contact</h3>
+    <h3>9. Updates and contact</h3>
     <p>This policy may be updated when game features or data processing practices change. The date of the latest update is shown at the top of this page. Where required, appropriate notices and consent processes will be applied for new processing purposes.</p>
     <p><strong>Developer:</strong> Muzaffer Eroğlu<br><strong>Application:</strong> Gearuna<br><strong>Contact:</strong> <a href="mailto:merogluyazilim@gmail.com">merogluyazilim@gmail.com</a></p>
   </article>
